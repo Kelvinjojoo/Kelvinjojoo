@@ -6,8 +6,10 @@ I like projects that start with a clear question and end with something people c
 
 ## Featured projects
 
-### SkinSense
-My undergraduate thesis, built with a team of three: skincare product recommendations for Indonesian shoppers. It checks product claims against ingredient data with IndoBERT, reads Indonesian consumer reviews with sentiment analysis, and recommends products with content-based filtering.
+### SkinSense: Does Your Skincare Do What It Claims?
+My undergraduate thesis, built with a team of three, covering 40 skincare products from SOCO by Sociolla. An effect such as brightening or anti-acne counts as verified only when the product description claims it, the ingredients back it up (EWG Skin Deep and INCIDecoder), and positive reviews outnumber negative ones. Claims and ingredient functions are compared with IndoSBERT, and 22,258 reviews go through a three-stage IndoBERT classifier. The website then recommends similar products by their verified effects, never with more hazardous ingredients than the one you are viewing, and shows an AI summary of each product. Adding INCIDecoder to EWG raised claim-verification F1 from 0.52 to 0.66, and each stage of the review classifier scored 0.88 to 0.89 macro-F1 on held-out reviews.
+
+[Live demo](https://skinsense-skincare-analysis.streamlit.app) | [Code](https://github.com/Kelvinjojoo/SkinSense)
 
 ### PatchCore vs YOLO: Does a Factory Need Labeled Defects?
 Visual defect inspection on chewing gum photos (VisA dataset). PatchCore, trained on good photos only, caught 97.3% of the defect photos. YOLO needed 40 labeled defect photos to match it.
